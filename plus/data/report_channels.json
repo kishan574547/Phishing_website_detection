@@ -1,0 +1,68 @@
+{
+  "defaultCountry": "IN",
+  "countries": {
+    "IN": {
+      "code": "IN",
+      "name": "India",
+      "officialAddressNote": "Always check the address bar shows the official .gov.in domain before entering any details.",
+      "channels": [
+        {
+          "id": "cybercrime-portal",
+          "name": "National Cyber Crime Reporting Portal",
+          "shortName": "File a complaint at cybercrime.gov.in",
+          "type": "url",
+          "url": "https://cybercrime.gov.in",
+          "domain": "cybercrime.gov.in",
+          "whoItIsFor": "Victims of financial fraud, credential theft, or cybercrime complaints",
+          "description": "Official Government of India portal to file formal cybercrime and online financial fraud complaints (see the official site for timings).",
+          "lastVerified": "2026-12-06"
+        },
+        {
+          "id": "helpline-1930",
+          "name": "National Cyber Crime Helpline",
+          "shortName": "Call 1930 now",
+          "type": "phone",
+          "phone": "1930",
+          "domain": "1930 • cybercrime.gov.in",
+          "whoItIsFor": "Victims where financial fraud has already occurred (call immediately to flag transactions)",
+          "description": "Official national cyber fraud helpline for immediate financial loss reporting (see the official site for timings).",
+          "lastVerified": "2026-12-06"
+        },
+        {
+          "id": "sanchar-saathi-chakshu",
+          "name": "Sanchar Saathi, Chakshu",
+          "shortName": "Report to Sanchar Saathi",
+          "type": "url",
+          "url": "https://sancharsaathi.gov.in/sfc",
+          "domain": "sancharsaathi.gov.in",
+          "whoItIsFor": "Anyone reporting suspected fraud calls, SMS, or WhatsApp messages",
+          "description": "Department of Telecommunications Chakshu facility to report suspected fraud calls, SMS, and WhatsApp lures (see the official site for timings).",
+          "lastVerified": "2026-12-06"
+        },
+        {
+          "id": "sanchar-saathi-home",
+          "name": "Sanchar Saathi Portal Home",
+          "shortName": "Open Sanchar Saathi Portal",
+          "type": "url",
+          "url": "https://sancharsaathi.gov.in",
+          "domain": "sancharsaathi.gov.in",
+          "whoItIsFor": "Citizens verifying telecom services and cyber safety tools",
+          "description": "Official Department of Telecommunications citizen portal home page (see the official site for timings).",
+          "lastVerified": "2026-12-06"
+        }
+      ]
+    },
+    "US": {
+      "code": "US",
+      "name": "United States",
+      "officialAddressNote": "Verify the official government domain in your browser address bar before entering personal details.",
+      "channels": []
+    },
+    "GB": {
+      "code": "GB",
+      "name": "United Kingdom",
+      "officialAddressNote": "Verify the official government domain in your browser address bar before entering personal details.",
+      "channels": []
+    }
+  }
+}

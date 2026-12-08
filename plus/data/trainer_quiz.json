@@ -1,0 +1,182 @@
+[
+  {
+    "id": "q1",
+    "channel": "URL",
+    "category": "Subdomain & URL Spoofing",
+    "prompt_text": "http://paypal.com.account-update.suspicious-domain.xyz/verify",
+    "is_phishing": true,
+    "real_verdict": "Phishing",
+    "red_flags": ["Trusted brand 'paypal.com' placed in subdomain", "High-abuse '.xyz' TLD", "Unencrypted HTTP transport"],
+    "attacker_goal": "Steal PayPal login credentials via deceptive domain hierarchy."
+  },
+  {
+    "id": "q2",
+    "channel": "URL",
+    "category": "Homoglyph & IP Evasion",
+    "prompt_text": "http://3232235876/chase/verify",
+    "is_phishing": true,
+    "real_verdict": "Phishing",
+    "red_flags": ["32-bit unsigned DWORD integer IP masking host", "Brand keyword stuffed in path", "No HTTPS TLS certificate"],
+    "attacker_goal": "Bypass naive domain-string blocklists using numeric IP representation."
+  },
+  {
+    "id": "q3",
+    "channel": "URL",
+    "category": "Homoglyph & IP Evasion",
+    "prompt_text": "https://rnicrosoft-support-portal.top/office365/login",
+    "is_phishing": true,
+    "real_verdict": "Phishing",
+    "red_flags": ["Visual confusable 'rn' mimicking 'm' in Microsoft", "Suspicious '.top' TLD", "Credential login path"],
+    "attacker_goal": "Exploit human visual similarity to harvest corporate Microsoft 365 credentials."
+  },
+  {
+    "id": "q4",
+    "channel": "URL",
+    "category": "Subdomain & URL Spoofing",
+    "prompt_text": "https://www.google.com@credential-gateway.cf/auth",
+    "is_phishing": true,
+    "real_verdict": "Phishing",
+    "red_flags": ["RFC 3986 '@' userinfo trick masking real host", "Disreputable '.cf' domain suffix"],
+    "attacker_goal": "Trick users into believing they are visiting google.com while connecting to credential-gateway.cf."
+  },
+  {
+    "id": "q5",
+    "channel": "URL",
+    "category": "Safe Legitimate Control",
+    "prompt_text": "https://github.com/scikit-learn/scikit-learn",
+    "is_phishing": false,
+    "real_verdict": "Legitimate",
+    "red_flags": [],
+    "attacker_goal": "None — legitimate HTTPS open-source repository URL."
+  },
+  {
+    "id": "q6",
+    "channel": "SMS",
+    "category": "Indian Smishing & KYC",
+    "prompt_text": "[SYNTHETIC SMS] Dear SBI YONO user, your PAN card KYC expired. Account blocked tonight unless updated: http://sbi-yono-kyc.xyz/login",
+    "is_phishing": true,
+    "real_verdict": "Phishing",
+    "red_flags": ["Urgent tonight account-block threat", "Impersonates SBI YONO", "Links to unverified '.xyz' domain"],
+    "attacker_goal": "Harvest banking credentials and NetBanking profile passwords."
+  },
+  {
+    "id": "q7",
+    "channel": "SMS",
+    "category": "Indian Smishing & KYC",
+    "prompt_text": "[SYNTHETIC SMS] Your electricity power will be disconnected tonight at 9.30 PM because bill was not updated. Contact bill officer immediately: http://ebill-pay-now.xyz/pay",
+    "is_phishing": true,
+    "real_verdict": "Phishing",
+    "red_flags": ["Artificial panic (tonight 9:30 PM cutoff)", "Fake utility officer claim", "External payment phishing URL"],
+    "attacker_goal": "Induce panic payment via UPI/card capture page or remote screen-share app."
+  },
+  {
+    "id": "q8",
+    "channel": "SMS",
+    "category": "Indian Smishing & KYC",
+    "prompt_text": "[SYNTHETIC SMS] Security Alert: Share the OTP immediately or dial *401*9876543210# to cancel Rs 49,999 unauthorized debit.",
+    "is_phishing": true,
+    "real_verdict": "Phishing",
+    "red_flags": ["Requests confidential OTP disclosure", "Abuses USSD '*401*' call-forwarding hijack", "Manufactured financial emergency"],
+    "attacker_goal": "Hijack incoming banking OTP SMS/calls to authorize fraudulent fund transfers."
+  },
+  {
+    "id": "q9",
+    "channel": "SMS",
+    "category": "Safe Legitimate Control",
+    "prompt_text": "[SYNTHETIC SMS] Your monthly broadband statement #88219 is ready on https://www.airtel.in — Never share your OTP with anyone.",
+    "is_phishing": false,
+    "real_verdict": "Legitimate",
+    "red_flags": [],
+    "attacker_goal": "None — informational notice linking directly to verified official domain with zero credential demands."
+  },
+  {
+    "id": "q10",
+    "channel": "SMS",
+    "category": "Indian Smishing & KYC",
+    "prompt_text": "[SYNTHETIC SMS] ITR refund approved of Rs 18,450! Verify bank details for refund within 24 hours: http://incometax-efiling-refund.xyz/claim",
+    "is_phishing": true,
+    "real_verdict": "Phishing",
+    "red_flags": ["Unsolicited tax refund financial lure", "24-hour urgency countdown", "Non-government '.xyz' domain"],
+    "attacker_goal": "Capture bank account numbers, debit card PINs, and ATM CVVs under tax refund pretext."
+  },
+  {
+    "id": "q11",
+    "channel": "Email Snippet",
+    "category": "Email Forensics & Attachments",
+    "prompt_text": "From: \"PayPal Support\" <alert@paypa1-notice.xyz> | Reply-To: harvest@other.top | Authentication-Results: spf=fail; dkim=fail; dmarc=fail | Attachment: receipt.pdf.exe",
+    "is_phishing": true,
+    "real_verdict": "Phishing",
+    "red_flags": ["SPF/DKIM/DMARC all FAIL", "Reply-To domain mismatch", "Typosquatting sender 'paypa1'", "Double-extension executable '.pdf.exe'"],
+    "attacker_goal": "Deliver malware dropper disguised as a PDF receipt and collect replies at an attacker inbox."
+  },
+  {
+    "id": "q12",
+    "channel": "Email Snippet",
+    "category": "Email Forensics & Attachments",
+    "prompt_text": "From: \"IT Helpdesk\" <admin@corp-reset.icu> | Link displays 'https://microsoft.com/reset' pointing to 'http://corp-reset.icu/login'",
+    "is_phishing": true,
+    "real_verdict": "Phishing",
+    "red_flags": ["Anchor text domain contradicts actual href destination", "Suspicious '.icu' domain suffix", "Authority impersonation (IT Helpdesk)"],
+    "attacker_goal": "Deceive employees into entering corporate SSO credentials on attacker infrastructure."
+  },
+  {
+    "id": "q13",
+    "channel": "Email Snippet",
+    "category": "Safe Legitimate Control",
+    "prompt_text": "From: \"GitHub Security\" <noreply@github.com> | Return-Path: bounce@github.com | Authentication-Results: spf=pass; dkim=pass; dmarc=pass | Link: https://github.com/settings/keys",
+    "is_phishing": false,
+    "real_verdict": "Legitimate",
+    "red_flags": [],
+    "attacker_goal": "None — aligned sender domains, passing SPF/DKIM/DMARC, and genuine destination link."
+  },
+  {
+    "id": "q14",
+    "channel": "URL",
+    "category": "Safe Legitimate Control",
+    "prompt_text": "https://docs.python.org/3/library/email.html",
+    "is_phishing": false,
+    "real_verdict": "Legitimate",
+    "red_flags": [],
+    "attacker_goal": "None — official Python Software Foundation technical documentation."
+  },
+  {
+    "id": "q15",
+    "channel": "Email Snippet",
+    "category": "Email Forensics & Attachments",
+    "prompt_text": "From: \"India Post\" <track@indiapost-fee.xyz> | Subject: Customs Parcel Held — Pay Rs 25 redelivery fee | Attachment: customs_label.pdf.html",
+    "is_phishing": true,
+    "real_verdict": "Phishing",
+    "red_flags": ["Fake India Post sender on '.xyz' domain", "HTML attachment disguised with '.pdf.html' double extension", "Advance-fee redelivery lure"],
+    "attacker_goal": "Harvest payment card details and run credential-stealing HTML smuggling payload locally."
+  },
+  {
+    "id": "q16",
+    "channel": "URL",
+    "category": "Subdomain & URL Spoofing",
+    "prompt_text": "https://appleid.apple.com.verify-notice.top/account/login",
+    "is_phishing": true,
+    "real_verdict": "Phishing",
+    "red_flags": ["Registered root domain is 'verify-notice.top', not 'apple.com'", "High-abuse '.top' TLD"],
+    "attacker_goal": "Harvest Apple ID credentials and 2FA recovery codes."
+  },
+  {
+    "id": "q17",
+    "channel": "SMS",
+    "category": "Indian Smishing & KYC",
+    "prompt_text": "[SYNTHETIC SMS] Aapka Paytm wallet block ho jayega! Turant KYC update kare link par: http://paytm-kyc-fast.click/verify",
+    "is_phishing": true,
+    "real_verdict": "Phishing",
+    "red_flags": ["Hinglish fear pressure ('block ho jayega')", "High-abuse '.click' TLD", "Fake KYC update lure"],
+    "attacker_goal": "Compromise Paytm wallet PIN and linked UPI bank account."
+  },
+  {
+    "id": "q18",
+    "channel": "Email Snippet",
+    "category": "Safe Legitimate Control",
+    "prompt_text": "From: \"Python Weekly\" <editors@pythonweekly.com> | spf=pass; dkim=pass; dmarc=pass | Link: https://www.pythonweekly.com/issues/latest",
+    "is_phishing": false,
+    "real_verdict": "Legitimate",
+    "red_flags": [],
+    "attacker_goal": "None — verified newsletter with aligned authentication headers."
+  }
+]

@@ -1,0 +1,16 @@
+services:
+  phishshield:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: phishshield-ml
+    ports:
+      - "8000:8000"
+    environment:
+      # Optional: set API_KEY to enforce X-API-Key auth on /api/history, /api/feedback, /api/reports/*
+      - API_KEY=${API_KEY:-}
+    volumes:
+      - ./data:/app/data
+      - ./models:/app/models
+      - ./reports:/app/reports
+    restart: unless-stopped

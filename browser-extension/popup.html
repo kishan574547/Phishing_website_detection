@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>PhishShield ML Guardian</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="brand">
+        <span class="dot"></span>
+        <span>PhishShield ML</span>
+      </div>
+      <div class="tabs">
+        <button id="tab-status" class="tab active">Status</button>
+        <button id="tab-settings" class="tab">Settings</button>
+      </div>
+    </header>
+
+    <section id="view-status" class="view">
+      <div id="loading-box" class="muted">Inspecting active URL locally...</div>
+      <div id="error-box" class="error hidden"></div>
+
+      <div id="result-box" class="hidden">
+        <div class="gauge-wrap">
+          <svg viewBox="0 0 120 70" class="gauge">
+            <path d="M 15 60 A 45 45 0 0 1 105 60" fill="none" stroke="#1e293b" stroke-width="10" stroke-linecap="round" />
+            <path id="gauge-arc" d="M 15 60 A 45 45 0 0 1 105 60" fill="none" stroke="#10b981" stroke-width="10" stroke-linecap="round" stroke-dasharray="141.37" stroke-dashoffset="141.37" />
+          </svg>
+          <div class="score-label"><span id="score-val">0</span><small>/100</small></div>
+        </div>
+
+        <div id="verdict-badge" class="verdict">Checking...</div>
+        <div id="url-text" class="url-box"></div>
+
+        <div class="reasons-section">
+          <h3>Top 3 Detection Signals</h3>
+          <ul id="reasons-list"></ul>
+        </div>
+
+        <div class="actions">
+          <button id="btn-rescan" class="btn primary">Re-scan URL</button>
+          <button id="btn-trust" class="btn secondary">Trust Domain</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="view-settings" class="view hidden">
+      <label class="field">
+        <span>PhishShield API Endpoint</span>
+        <input id="inp-api-url" type="text" placeholder="http://127.0.0.1:8000/api/analyze" />
+      </label>
+
+      <label class="field">
+        <span>Alert Sensitivity</span>
+        <select id="inp-sensitivity">
+          <option value="strict">Strict (Score &ge; 34)</option>
+          <option value="balanced">Balanced (Score &ge; 50)</option>
+          <option value="high_only">High Risk Only (Score &ge; 67)</option>
+        </select>
+      </label>
+
+      <label class="field">
+        <span>Trusted Domain Whitelist (comma-separated)</span>
+        <textarea id="inp-whitelist" rows="3" placeholder="localhost, 127.0.0.1, github.com"></textarea>
+      </label>
+
+      <button id="btn-save-settings" class="btn primary full">Save Settings</button>
+      <div id="settings-saved" class="saved hidden">Settings saved cleanly.</div>
+    </section>
+
+    <footer class="footer">Privacy-first: URL only • Zero cookies or DOM transmitted</footer>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

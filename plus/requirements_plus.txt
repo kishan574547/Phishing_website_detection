@@ -1,0 +1,2 @@
+# PhishShield Plus additional requirements.
+# Uses Python standard library + core PhishShield ML environment cleanly with zero new third-party dependencies required.

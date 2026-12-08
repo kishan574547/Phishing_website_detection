@@ -1,0 +1,30 @@
+From: "PayPal Security Support" <alert@paypa1-support-notice.xyz>
+Reply-To: "Account Recovery" <harvest@billing-verify-desk.top>
+Return-Path: <bounce@spoofed-mailer.cf>
+To: user@example.com
+Subject: URGENT: Your PayPal account will be suspended within 24 hours <script>alert(1)</script>
+Authentication-Results: mx.example.com; spf=fail smtp.mailfrom=spoofed-mailer.cf; dkim=fail header.d=paypa1-support-notice.xyz; dmarc=fail action=quarantine
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="BOUNDARY_123"
+
+--BOUNDARY_123
+Content-Type: text/html; charset="utf-8"
+
+<html>
+<body>
+<p>Dear Customer,</p>
+<p>Urgent action required! Unauthorized login detected. Verify your identity immediately within 24 hours to avoid permanent account block:</p>
+<p><a href="http://paypal.com.verify-billing.xyz/login.php?cmd=verify">https://www.paypal.com/signin</a></p>
+<p>Please open the attached receipt form.</p>
+<script>alert('xss')</script>
+</body>
+</html>
+
+--BOUNDARY_123
+Content-Type: application/octet-stream; name="invoice_receipt.pdf.exe"
+Content-Disposition: attachment; filename="invoice_receipt.pdf.exe"
+Content-Transfer-Encoding: base64
+
+U1lOVEhFVElDX1RFU1RfQVRUQUNITUVOVA==
+
+--BOUNDARY_123--

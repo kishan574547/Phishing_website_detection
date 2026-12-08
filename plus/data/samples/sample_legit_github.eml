@@ -1,0 +1,13 @@
+From: "GitHub Security" <noreply@github.com>
+Reply-To: "GitHub Support" <support@github.com>
+Return-Path: <bounce@github.com>
+To: developer@example.com
+Subject: [GitHub] A new SSH key was added to your account
+Authentication-Results: mx.example.com; spf=pass; dkim=pass header.d=github.com; dmarc=pass
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+
+Hi developer,
+A new SSH public key was added to your GitHub account.
+If you initiated this change, no further action is needed.
+Visit https://github.com/settings/keys to review your active SSH keys.

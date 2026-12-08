@@ -1,0 +1,249 @@
+{
+  "categories": [
+    {
+      "id": "upi_kyc",
+      "name": "UPI / Wallet KYC Suspension Scam",
+      "severity_boost": 45,
+      "tactics": [
+        {
+          "tactic": "Fake UPI / Wallet KYC Expiry Notice",
+          "psychological_principle": "Urgency & Fear of Service Loss",
+          "patterns": [
+            { "phrase": "paytm kyc", "language": "English" },
+            { "phrase": "phonepe kyc", "language": "English" },
+            { "phrase": "gpay kyc", "language": "English" },
+            { "phrase": "upi id blocked", "language": "English" },
+            { "phrase": "upi blocked", "language": "English" },
+            { "phrase": "kyc has expired", "language": "English" },
+            { "phrase": "kyc suspended", "language": "English" },
+            { "phrase": "complete your kyc", "language": "English" },
+            { "phrase": "update pan kyc", "language": "English" },
+            { "phrase": "केवाईसी अपडेट", "language": "Hindi (Devanagari)" },
+            { "phrase": "यूपीआई खाता बंद", "language": "Hindi (Devanagari)" },
+            { "phrase": "केवाईसी पूरा करें", "language": "Hindi (Devanagari)" },
+            { "phrase": "கேஒய்சி புதுப்பிக்க", "language": "Tamil" },
+            { "phrase": "யுபிஐ கணக்கு முடக்க", "language": "Tamil" },
+            { "phrase": "kyc update kare", "language": "Hinglish" },
+            { "phrase": "kyc nahi kiya to band", "language": "Hinglish" },
+            { "phrase": "paytm wallet block ho jayega", "language": "Hinglish" },
+            { "phrase": "kyc panlam", "language": "Tanglish" },
+            { "phrase": "upi account mudakkam", "language": "Tanglish" },
+            { "phrase": "upi link pannunga", "language": "Tanglish" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bank_account_block",
+      "name": "Bank Account Block / NetBanking Spoof",
+      "severity_boost": 48,
+      "tactics": [
+        {
+          "tactic": "Impersonating Major Indian Banks (SBI/HDFC/ICICI/Axis/YONO)",
+          "psychological_principle": "Authority & Loss Aversion",
+          "patterns": [
+            { "phrase": "sbi yono", "language": "English" },
+            { "phrase": "yono sbi", "language": "English" },
+            { "phrase": "sbi account", "language": "English" },
+            { "phrase": "hdfc account", "language": "English" },
+            { "phrase": "icici account", "language": "English" },
+            { "phrase": "axis bank", "language": "English" },
+            { "phrase": "netbanking blocked", "language": "English" },
+            { "phrase": "account will be blocked today", "language": "English" },
+            { "phrase": "pan card update", "language": "English" },
+            { "phrase": "एसबीआई खाता", "language": "Hindi (Devanagari)" },
+            { "phrase": "बैंक खाता बंद हो जाएगा", "language": "Hindi (Devanagari)" },
+            { "phrase": "नेटबैंकिंग ब्लॉक", "language": "Hindi (Devanagari)" },
+            { "phrase": "வங்கி கணக்கு முடக்கப்படும்", "language": "Tamil" },
+            { "phrase": "பான் கார்டு அப்டேட்", "language": "Tamil" },
+            { "phrase": "aapka sbi khata band", "language": "Hinglish" },
+            { "phrase": "aapka bank account block", "language": "Hinglish" },
+            { "phrase": "turant pan link kare", "language": "Hinglish" },
+            { "phrase": "ungal bank account block aagum", "language": "Tanglish" },
+            { "phrase": "pan card update pannunga", "language": "Tanglish" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "electricity_bill",
+      "name": "Electricity Bill Disconnection Scam",
+      "severity_boost": 46,
+      "tactics": [
+        {
+          "tactic": "Same-Night Power Cut Threat",
+          "psychological_principle": "Extreme Time Pressure & Panic",
+          "patterns": [
+            { "phrase": "electricity power will be disconnected", "language": "English" },
+            { "phrase": "electricity disconnected tonight", "language": "English" },
+            { "phrase": "power cut tonight", "language": "English" },
+            { "phrase": "electricity bill not updated", "language": "English" },
+            { "phrase": "bill officer", "language": "English" },
+            { "phrase": "बिजली का बिल", "language": "Hindi (Devanagari)" },
+            { "phrase": "बिजली कनेक्शन काट दिया जाएगा", "language": "Hindi (Devanagari)" },
+            { "phrase": "रात 9:30 बजे बिजली कट", "language": "Hindi (Devanagari)" },
+            { "phrase": "மின்சாரம் துண்டிக்கப்படும்", "language": "Tamil" },
+            { "phrase": "மின் கட்டணம் செலுத்தவில்லை", "language": "Tamil" },
+            { "phrase": "aaj raat bijli kat jayegi", "language": "Hinglish" },
+            { "phrase": "bijli bill update nahi hua", "language": "Hinglish" },
+            { "phrase": "eb bill kattalana current cut", "language": "Tanglish" },
+            { "phrase": "iniku night power cut aagum", "language": "Tanglish" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "courier_customs",
+      "name": "Fake Courier / Customs / India Post Hold",
+      "severity_boost": 45,
+      "tactics": [
+        {
+          "tactic": "Delivery Suspension or Customs Duty Extortion",
+          "psychological_principle": "Curiosity, Fear & Authority",
+          "patterns": [
+            { "phrase": "india post", "language": "English" },
+            { "phrase": "customs clearance", "language": "English" },
+            { "phrase": "parcel has arrived at warehouse", "language": "English" },
+            { "phrase": "incomplete address", "language": "English" },
+            { "phrase": "redelivery fee", "language": "English" },
+            { "phrase": "illegal items found in parcel", "language": "English" },
+            { "phrase": "भारतीय डाक", "language": "Hindi (Devanagari)" },
+            { "phrase": "पार्सल अटका हुआ है", "language": "Hindi (Devanagari)" },
+            { "phrase": "कस्टम शुल्क", "language": "Hindi (Devanagari)" },
+            { "phrase": "இந்தியா போஸ்ட்", "language": "Tamil" },
+            { "phrase": "பார்சல் நிறுத்தப்பட்டுள்ளது", "language": "Tamil" },
+            { "phrase": "aapka parcel customs me fasa hai", "language": "Hinglish" },
+            { "phrase": "address update kare parcel ke liye", "language": "Hinglish" },
+            { "phrase": "ungal parcel hold la iruku", "language": "Tanglish" },
+            { "phrase": "delivery address update pannunga", "language": "Tanglish" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "income_tax_refund",
+      "name": "Income Tax / ITR Refund Phish",
+      "severity_boost": 45,
+      "tactics": [
+        {
+          "tactic": "Fraudulent Government Tax Refund Lure",
+          "psychological_principle": "Authority & Financial Greed",
+          "patterns": [
+            { "phrase": "income tax refund", "language": "English" },
+            { "phrase": "itr refund approved", "language": "English" },
+            { "phrase": "tax refund of rs", "language": "English" },
+            { "phrase": "verify bank details for refund", "language": "English" },
+            { "phrase": "आयकर रिफंड", "language": "Hindi (Devanagari)" },
+            { "phrase": "टैक्स रिफंड मंजूर", "language": "Hindi (Devanagari)" },
+            { "phrase": "வருமான வரி திரும்ப", "language": "Tamil" },
+            { "phrase": "வரி ரீபண்ட் ஒப்புதல்", "language": "Tamil" },
+            { "phrase": "aapka tax refund approve hua hai", "language": "Hinglish" },
+            { "phrase": "itr refund claim kare", "language": "Hinglish" },
+            { "phrase": "income tax refund vandhiruku", "language": "Tanglish" },
+            { "phrase": "bank details confirm pannunga", "language": "Tanglish" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "job_lottery",
+      "name": "Part-Time Task Job / KBC Lottery Scam",
+      "severity_boost": 44,
+      "tactics": [
+        {
+          "tactic": "Unrealistic Daily Income or Prize Windfall Lure",
+          "psychological_principle": "Greed, Scarcity & Social Proof",
+          "patterns": [
+            { "phrase": "kbc lottery", "language": "English" },
+            { "phrase": "won rs.", "language": "English" },
+            { "phrase": "work from home part time", "language": "English" },
+            { "phrase": "earn rs 3000 daily", "language": "English" },
+            { "phrase": "like youtube videos and earn", "language": "English" },
+            { "phrase": "केबीसी लॉटरी", "language": "Hindi (Devanagari)" },
+            { "phrase": "घर बैठे कमाएं", "language": "Hindi (Devanagari)" },
+            { "phrase": "इनाम जीता है", "language": "Hindi (Devanagari)" },
+            { "phrase": "பரிசு வென்றுள்ளீர்கள்", "language": "Tamil" },
+            { "phrase": "வீட்டிலிருந்தே வேலை", "language": "Tamil" },
+            { "phrase": "ghar baithe paise kamaye", "language": "Hinglish" },
+            { "phrase": "aapne 25 lakh jeeta hai", "language": "Hinglish" },
+            { "phrase": "veetla irunthe sambathikkalam", "language": "Tanglish" },
+            { "phrase": "lottery prize win pannirukinga", "language": "Tanglish" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fake_otp",
+      "name": "Fake OTP / Call-Forwarding / Remote App Scam",
+      "severity_boost": 50,
+      "tactics": [
+        {
+          "tactic": "OTP Harvesting or USSD Call-Forwarding Hijack",
+          "psychological_principle": "Compliance & Manufactured Emergency",
+          "patterns": [
+            { "phrase": "share the otp", "language": "English" },
+            { "phrase": "enter otp to cancel", "language": "English" },
+            { "phrase": "install anydesk", "language": "English" },
+            { "phrase": "install quicksupport", "language": "English" },
+            { "phrase": "dial *401*", "language": "English" },
+            { "phrase": "dial *21*", "language": "English" },
+            { "phrase": "ओटीपी साझा करें", "language": "Hindi (Devanagari)" },
+            { "phrase": "ओटीपी बताएं", "language": "Hindi (Devanagari)" },
+            { "phrase": "ओटीपी भेजें", "language": "Hindi (Devanagari)" },
+            { "phrase": "ஓடிபி பகிரவும்", "language": "Tamil" },
+            { "phrase": "ஓடிபி எண்ணை அனுப்பவும்", "language": "Tamil" },
+            { "phrase": "otp share karo", "language": "Hinglish" },
+            { "phrase": "otp batao turant", "language": "Hinglish" },
+            { "phrase": "verification otp bheje", "language": "Hinglish" },
+            { "phrase": "otp sollunga", "language": "Tanglish" },
+            { "phrase": "intha otp anuppunga", "language": "Tanglish" }
+          ]
+        }
+      ]
+    }
+  ],
+  "synthetic_samples": [
+    { "id": 1, "category": "upi_kyc", "language": "English", "label": "[SYNTHETIC] Paytm KYC Expiry", "text": "URGENT: Your Paytm KYC has expired today. Complete your KYC within 2 hours or wallet will be blocked: http://paytm-kyc-update.xyz/verify" },
+    { "id": 2, "category": "upi_kyc", "language": "English", "label": "[SYNTHETIC] PhonePe UPI Block", "text": "Alert! Your PhonePe KYC is pending. Your UPI ID blocked risk detected. Update PAN KYC now: http://phonepe-upi-help.top/login" },
+    { "id": 3, "category": "upi_kyc", "language": "English", "label": "[SYNTHETIC] GPay KYC Trap", "text": "Dear User, GPay KYC suspended due to NPCI guideline. Verify immediately: http://gpay-npci-check.cf/auth" },
+    { "id": 4, "category": "upi_kyc", "language": "Hindi (Devanagari)", "label": "[SYNTHETIC] Hindi UPI KYC", "text": "चेतावनी: आपका यूपीआई खाता बंद हो सकता है। तुरंत केवाईसी अपडेट और केवाईसी पूरा करें: http://upi-kyc-india.xyz/login" },
+    { "id": 5, "category": "upi_kyc", "language": "Tamil", "label": "[SYNTHETIC] Tamil UPI KYC", "text": "அவசரம்: உங்கள் யுபிஐ கணக்கு முடக்க படலாம். உடனே கேஒய்சி புதுப்பிக்க இங்கே கிளிக் செய்யவும்: http://upi-tamil-kyc.top/auth" },
+    { "id": 6, "category": "upi_kyc", "language": "Hinglish", "label": "[SYNTHETIC] Hinglish Paytm KYC", "text": "Dear customer paytm wallet block ho jayega agar kyc nahi kiya to band hoga. Jaldi kyc update kare: http://paytm-kyc-fast.click/verify" },
+    { "id": 7, "category": "upi_kyc", "language": "Tanglish", "label": "[SYNTHETIC] Tanglish GPay KYC", "text": "Warning! Ungal upi account mudakkam thavirka udane kyc panlam, intha link la upi link pannunga: http://gpay-kyc-tn.icu/update" },
+
+    { "id": 8, "category": "bank_account_block", "language": "English", "label": "[SYNTHETIC] SBI YONO Block", "text": "Dear SBI YONO user, your SBI account NetBanking blocked alert! Account will be blocked today unless PAN card update completes: http://sbi-yono-kyc.xyz/login" },
+    { "id": 9, "category": "bank_account_block", "language": "English", "label": "[SYNTHETIC] HDFC PAN Trap", "text": "URGENT: Your HDFC account will be suspended for missing PAN card update. Update within 24 hours: http://hdfc-pan-verify.top/secure" },
+    { "id": 10, "category": "bank_account_block", "language": "English", "label": "[SYNTHETIC] ICICI/Axis Freeze", "text": "Axis Bank & ICICI account compliance notice: verify your identity to stop immediate account freeze: http://icici-axis-auth.cam/verify" },
+    { "id": 11, "category": "bank_account_block", "language": "Hindi (Devanagari)", "label": "[SYNTHETIC] Hindi SBI Warning", "text": "सूचना: आपका एसबीआई खाता और नेटबैंकिंग ब्लॉक किया जा रहा है। आज ही बैंक खाता बंद हो जाएगा से बचने के लिए लिंक खोलें: http://sbi-alert-in.xyz/pan" },
+    { "id": 12, "category": "bank_account_block", "language": "Tamil", "label": "[SYNTHETIC] Tamil Bank Freeze", "text": "எச்சரிக்கை: உங்கள் வங்கி கணக்கு முடக்கப்படும்! உடனடியாக பான் கார்டு அப்டேட் செய்யவும்: http://bank-pan-tn.top/login" },
+    { "id": 13, "category": "bank_account_block", "language": "Hinglish", "label": "[SYNTHETIC] Hinglish Bank Lock", "text": "Alert: Aapka SBI khata band aur aapka bank account block hone wala hai, turant pan link kare: http://yono-pan-help.xyz/signin" },
+    { "id": 14, "category": "bank_account_block", "language": "Tanglish", "label": "[SYNTHETIC] Tanglish Bank Lock", "text": "Urgent: Ungal bank account block aagum. Udane pan card update pannunga: http://sbi-tn-portal.rest/verify" },
+
+    { "id": 15, "category": "electricity_bill", "language": "English", "label": "[SYNTHETIC] Power Cut Tonight", "text": "Dear consumer your electricity power will be disconnected tonight at 9.30 PM because your electricity bill not updated. Contact bill officer: http://ebill-pay-now.xyz/pay" },
+    { "id": 16, "category": "electricity_bill", "language": "Hindi (Devanagari)", "label": "[SYNTHETIC] Hindi Bijli Cut", "text": "जरूरी सूचना: आपका बिजली का बिल बकाया है। आज रात 9:30 बजे बिजली कट और बिजली कनेक्शन काट दिया जाएगा: http://bijli-seva-pay.top/bill" },
+    { "id": 17, "category": "electricity_bill", "language": "Tamil", "label": "[SYNTHETIC] Tamil EB Cut", "text": "அவசர அறிவிப்பு: மின் கட்டணம் செலுத்தவில்லை என்பதால் இன்று இரவு மின்சாரம் துண்டிக்கப்படும்: http://tneb-pay-alert.icu/bill" },
+    { "id": 18, "category": "electricity_bill", "language": "Hinglish", "label": "[SYNTHETIC] Hinglish Bijli Scam", "text": "Sir aapka bijli bill update nahi hua hai, aaj raat bijli kat jayegi. Turant check kare: http://bijli-online-desk.click/update" },
+    { "id": 19, "category": "electricity_bill", "language": "Tanglish", "label": "[SYNTHETIC] Tanglish EB Cut", "text": "Dear consumer eb bill kattalana current cut aagum, iniku night power cut aagum! Pay fast: http://eb-bill-update.xyz/pay" },
+
+    { "id": 20, "category": "courier_customs", "language": "English", "label": "[SYNTHETIC] India Post Hold", "text": "India Post: Your parcel has arrived at warehouse but cannot be delivered due to incomplete address. Pay redelivery fee Rs 25: http://indiapost-track-fee.xyz/addr" },
+    { "id": 21, "category": "courier_customs", "language": "English", "label": "[SYNTHETIC] Customs Clearance Lure", "text": "Customs clearance alert: illegal items found in parcel under your Aadhaar. Verify urgently or face legal action: http://customs-verify-in.top/case" },
+    { "id": 22, "category": "courier_customs", "language": "Hindi (Devanagari)", "label": "[SYNTHETIC] Hindi Parcel Customs", "text": "भारतीय डाक सूचना: आपका पार्सल अटका हुआ है। कस्टम शुल्क भुगतान करने के लिए लिंक खोलें: http://dak-parcel-fee.cam/pay" },
+    { "id": 23, "category": "courier_customs", "language": "Tamil", "label": "[SYNTHETIC] Tamil Courier Hold", "text": "இந்தியா போஸ்ட்: முகவரி சரியில்லாததால் உங்கள் பார்சல் நிறுத்தப்பட்டுள்ளது. உடனே சரிபார்க்கவும்: http://post-track-tn.icu/update" },
+    { "id": 24, "category": "courier_customs", "language": "Hinglish", "label": "[SYNTHETIC] Hinglish Customs Trap", "text": "Alert: Aapka parcel customs me fasa hai, jaldi address update kare parcel ke liye: http://courier-clearance-in.xyz/update" },
+
+    { "id": 25, "category": "income_tax_refund", "language": "English", "label": "[SYNTHETIC] ITR Refund Trap", "text": "ITR refund approved! You are eligible for Income Tax refund of Rs 18,450. Verify bank details for refund now: http://incometax-efiling-refund.xyz/claim" },
+    { "id": 26, "category": "income_tax_refund", "language": "Hindi (Devanagari)", "label": "[SYNTHETIC] Hindi ITR Refund", "text": "बधाई हो! आपका ₹14,500 का आयकर रिफंड और टैक्स रिफंड मंजूर हो गया है। क्लेम करें: http://itr-refund-portal.top/verify" },
+    { "id": 27, "category": "income_tax_refund", "language": "Hinglish", "label": "[SYNTHETIC] Hinglish Tax Refund", "text": "Good news: Aapka tax refund approve hua hai, turant itr refund claim kare: http://tax-claim-india.click/bank" },
+    { "id": 28, "category": "income_tax_refund", "language": "Tanglish", "label": "[SYNTHETIC] Tamil/Tanglish Tax", "text": "உங்கள் வருமான வரி திரும்ப வரி ரீபண்ட் ஒப்புதல்: income tax refund vandhiruku, udane bank details confirm pannunga: http://efiling-tn-tax.xyz/claim" },
+
+    { "id": 29, "category": "job_lottery", "language": "English", "label": "[SYNTHETIC] Task Job Scam", "text": "Work from home part time job! Like YouTube videos and earn Rs 3000 daily via WhatsApp/Telegram task: http://daily-task-wfh.buzz/join" },
+    { "id": 30, "category": "job_lottery", "language": "Hindi (Devanagari)", "label": "[SYNTHETIC] Hindi KBC Lottery", "text": "बधाई! आपने केबीसी लॉटरी में ₹25 लाख का इनाम जीता है, घर बैठे कमाएं ऑफर: http://kbc-winner-claim.vip/prize" },
+    { "id": 31, "category": "job_lottery", "language": "Tamil", "label": "[SYNTHETIC] Tamil Prize / Job", "text": "வாழ்த்துக்கள்! நீங்கள் பரிசு வென்றுள்ளீர்கள் மற்றும் வீட்டிலிருந்தே வேலை வாய்ப்பு பெறலாம்: http://prize-wfh-tn.top/claim" },
+
+    { "id": 32, "category": "fake_otp", "language": "English", "label": "[SYNTHETIC] Call Forwarding & OTP", "text": "Security Alert: Rs 49,999 debit initiated! Share the OTP or enter OTP to cancel immediately. Or dial *401*9876543210# and install AnyDesk for help." },
+    { "id": 33, "category": "fake_otp", "language": "Hinglish", "label": "[SYNTHETIC] Hinglish OTP Trap", "text": "Sir aapka KYC verify karne ke liye turant otp share karo aur otp batao turant! Verification otp bheje abhi." },
+    { "id": 34, "category": "fake_otp", "language": "Tanglish", "label": "[SYNTHETIC] Tanglish OTP Trap", "text": "Sir ungal cashback varathukku intha otp anuppunga, udane otp sollunga please." },
+
+    { "id": 35, "category": "benign", "language": "English", "label": "[SYNTHETIC] Benign Legitimate Alert", "text": "Your monthly broadband statement for order #88219 is ready. Check official portal at https://www.airtel.in or call official support." }
+  ]
+}

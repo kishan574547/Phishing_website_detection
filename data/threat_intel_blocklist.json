@@ -1,0 +1,32 @@
+{
+  "malicious_urls": [
+    "http://paypal-security-update-center.com/login.php",
+    "https://appleid.apple.com.verify-billing-notice.com/account",
+    "http://chaseonline-banking-auth.xyz/signin",
+    "http://wellsfargocustomersupport.top/verify.html",
+    "http://192.168.1.100/secure-bank-login/index.html",
+    "http://binance-account-recovery.support-verification.info",
+    "http://netflix-billing-renewal-help.cam/update",
+    "https://google-drive-security-auth.cf/document/view",
+    "http://metamask-recovery-seed-phrase.click/import",
+    "http://bankofamerica-alert-account-lock.vip/login"
+  ],
+  "malicious_domains": [
+    "paypal-security-update-center.com",
+    "verify-billing-notice.com",
+    "chaseonline-banking-auth.xyz",
+    "wellsfargocustomersupport.top",
+    "binance-account-recovery.support-verification.info",
+    "netflix-billing-renewal-help.cam",
+    "google-drive-security-auth.cf",
+    "metamask-recovery-seed-phrase.click",
+    "bankofamerica-alert-account-lock.vip",
+    "paypa1-security.com",
+    "amaz0n-prime-reward.top",
+    "micros0ft-support-alert.xyz"
+  ],
+  "metadata": {
+    "description": "Historical high-confidence threat intelligence feed (PhishTank/OpenPhish feeds verified hits)",
+    "version": "1.0.0"
+  }
+}

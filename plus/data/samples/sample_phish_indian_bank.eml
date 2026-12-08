@@ -1,0 +1,24 @@
+From: "SBI YONO Compliance Desk" <notice@sbi-kyc-portal.top>
+Reply-To: "Verification Officer" <officer@yono-helpdesk-in.xyz>
+Return-Path: <mailer@yono-helpdesk-in.xyz>
+To: customer@example.in
+Subject: Immediate Action Required: SBI NetBanking PAN KYC Update
+Authentication-Results: mx.example.in; spf=softfail; dkim=none; dmarc=fail
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="BOUNDARY_SBI"
+
+--BOUNDARY_SBI
+Content-Type: text/plain; charset="utf-8"
+
+Dear SBI YONO Customer,
+Your NetBanking access has been restricted due to missing PAN KYC verification.
+Update immediately via https://sbi.co.in.kyc-verify-now.xyz/login to prevent account freeze tonight.
+
+--BOUNDARY_SBI
+Content-Type: text/html; name="SBI_KYC_Form.pdf.html"
+Content-Disposition: attachment; filename="SBI_KYC_Form.pdf.html"
+Content-Transfer-Encoding: base64
+
+PGh0bWw+PC9odG1sPg==
+
+--BOUNDARY_SBI--
